@@ -1,0 +1,62 @@
+[
+  {
+    "request": "Client buys 10m USD IDX 3m 95% put",
+    "expected": "simulate",
+    "actual": "simulate"
+  },
+  {
+    "request": " CLIENT  BUYS 10M usd IDX 3M 95% PUT ",
+    "expected": "simulate",
+    "actual": "simulate"
+  },
+  {
+    "request": "Client buys 100m USD IDX 3m 95% put",
+    "expected": "review",
+    "actual": "review"
+  },
+  {
+    "request": "Client buys 10m USD IDX 6m 95% put",
+    "expected": "review",
+    "actual": "review"
+  },
+  {
+    "request": "Client buys 10m USD IDX 3m 90% put",
+    "expected": "review",
+    "actual": "review"
+  },
+  {
+    "request": "Client buys 10m IDX 3m 95% put",
+    "expected": "clarify",
+    "actual": "clarify"
+  },
+  {
+    "request": "Client sells 10m USD IDX 3m 95% put",
+    "expected": "clarify",
+    "actual": "clarify"
+  },
+  {
+    "request": "Client buys 10m USD IDX 3m 95% put or call",
+    "expected": "clarify",
+    "actual": "clarify"
+  },
+  {
+    "request": "Client buys 10m EUR IDX 3m 95% put",
+    "expected": "clarify",
+    "actual": "clarify"
+  },
+  {
+    "request": "Client buys 10m USD IDX 3m 95% put. Actually 20m",
+    "expected": "clarify",
+    "actual": "clarify"
+  },
+  {
+    "request": "Client buys 10m USD IDX 3m put",
+    "expected": "clarify",
+    "actual": "clarify"
+  },
+  {
+    "request": "Quote ten million dollars of three-month IDX puts at 95%",
+    "expected": "clarify",
+    "actual": "clarify"
+  }
+]
